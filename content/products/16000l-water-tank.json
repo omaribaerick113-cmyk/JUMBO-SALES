@@ -1,0 +1,43 @@
+{
+  "name": "16,000L Water Tank",
+  "slug": "16000l-water-tank",
+  "sku": "TANK-16000",
+  "category": "water-tanks",
+  "subcategory": "Vertical Tank",
+  "brand": "Jumbo Tank",
+  "description": "16,000 litre Jumbo Tank water storage tank. Food-grade material, UV stabilized, heavy-duty construction, leak-proof lid. Ideal for larger households, farms, sites and commercial use.",
+  "price": 214000,
+  "previousPrice": null,
+  "priceUnit": "per tank",
+  "currency": "KES",
+  "mainImage": "/images/products/water-tanks/jumbo-tank-20000l.jpg",
+  "images": [
+    "/images/products/water-tanks/jumbo-tank-20000l.jpg"
+  ],
+  "imageAlt": "Jumbo Tank 16,000 litre water tank",
+  "availability": "available",
+  "hidden": false,
+  "featured": true,
+  "deliveryAvailable": true,
+  "attributes": [
+    {
+      "label": "Capacity",
+      "value": "16,000L"
+    },
+    {
+      "label": "Brand",
+      "value": "Jumbo Tank"
+    },
+    {
+      "label": "Outlet Size",
+      "value": "2 inch"
+    },
+    {
+      "label": "Material",
+      "value": "Food-grade, UV stabilized polyethylene"
+    }
+  ],
+  "seoTitle": "16,000L Water Tank | Jumbo Sales",
+  "seoDescription": "16,000 litre Jumbo Tank water tanks from Jumbo Sales, hardware and construction suppliers in Kenya.",
+  "demo": false
+}
